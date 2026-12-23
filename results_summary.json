@@ -1,0 +1,188 @@
+{
+  "dataset_1": {
+    "info": {
+      "rows": 244,
+      "cols": 7,
+      "missing": 0,
+      "duplicates": 1
+    },
+    "target_counts": {
+      "0": 135,
+      "1": 109
+    },
+    "train_size": 195,
+    "test_size": 49,
+    "results": [
+      {
+        "Algoritma": "Lojistik Regresyon",
+        "Accuracy": 0.6735,
+        "Precision": 0.6364,
+        "Recall": 0.6364,
+        "F1-Skor": 0.6364,
+        "ROC-AUC": 0.7239,
+        "CV5-Accuracy": 0.5654,
+        "CV5-F1": 0.4904
+      },
+      {
+        "Algoritma": "Rastgele Orman",
+        "Accuracy": 0.5918,
+        "Precision": 0.55,
+        "Recall": 0.5,
+        "F1-Skor": 0.5238,
+        "ROC-AUC": 0.6019,
+        "CV5-Accuracy": 0.5575,
+        "CV5-F1": 0.473
+      },
+      {
+        "Algoritma": "Destek Vektör Makineleri (SVC)",
+        "Accuracy": 0.551,
+        "Precision": 0.5,
+        "Recall": 0.4545,
+        "F1-Skor": 0.4762,
+        "ROC-AUC": 0.6178,
+        "CV5-Accuracy": 0.5821,
+        "CV5-F1": 0.4657
+      }
+    ],
+    "best_cm": [
+      [
+        19,
+        8
+      ],
+      [
+        8,
+        14
+      ]
+    ]
+  },
+  "dataset_2": {
+    "info": {
+      "rows": 220,
+      "cols": 3,
+      "missing": 0,
+      "duplicates": 0
+    },
+    "corr": {
+      "value": {
+        "value": 1.0,
+        "capital": 0.5125,
+        "invest": 0.8625
+      },
+      "capital": {
+        "value": 0.5125,
+        "capital": 1.0,
+        "invest": 0.6756
+      },
+      "invest": {
+        "value": 0.8625,
+        "capital": 0.6756,
+        "invest": 1.0
+      }
+    },
+    "skew_invest": 3.0484,
+    "train_size": 176,
+    "test_size": 44,
+    "results": [
+      {
+        "Algoritma": "Rastgele Orman Regresyonu",
+        "MAE": 29.77,
+        "RMSE": 55.6,
+        "R2": 0.9478,
+        "CV5-MAE": 49.06,
+        "CV5-R2": 0.7441
+      },
+      {
+        "Algoritma": "Gradyan Artırma Regresyonu",
+        "MAE": 34.62,
+        "RMSE": 63.62,
+        "R2": 0.9316,
+        "CV5-MAE": 53.51,
+        "CV5-R2": 0.6713
+      },
+      {
+        "Algoritma": "Doğrusal Regresyon",
+        "MAE": 41.89,
+        "RMSE": 64.08,
+        "R2": 0.9306,
+        "CV5-MAE": 57.75,
+        "CV5-R2": 0.7474
+      }
+    ]
+  },
+  "dataset_3": {
+    "info": {
+      "rows": 303,
+      "cols": 9,
+      "missing": 0,
+      "duplicates": 0
+    },
+    "target_counts": {
+      "0": 165,
+      "1": 138
+    },
+    "train_size": 242,
+    "test_size": 61,
+    "results": [
+      {
+        "Algoritma": "K-En Yakın Komşu (KNN)",
+        "Accuracy": 0.8852,
+        "Precision": 0.8889,
+        "Recall": 0.8571,
+        "F1-Skor": 0.8727,
+        "ROC-AUC": 0.9367,
+        "CV5-Accuracy": 0.8152,
+        "CV5-F1": 0.7961
+      },
+      {
+        "Algoritma": "Lojistik Regresyon",
+        "Accuracy": 0.8852,
+        "Precision": 0.92,
+        "Recall": 0.8214,
+        "F1-Skor": 0.8679,
+        "ROC-AUC": 0.9567,
+        "CV5-Accuracy": 0.8284,
+        "CV5-F1": 0.8118
+      },
+      {
+        "Algoritma": "Rastgele Orman",
+        "Accuracy": 0.8852,
+        "Precision": 0.92,
+        "Recall": 0.8214,
+        "F1-Skor": 0.8679,
+        "ROC-AUC": 0.9156,
+        "CV5-Accuracy": 0.8381,
+        "CV5-F1": 0.8179
+      }
+    ],
+    "importances": {
+      "PCTCHRT": 0.0221,
+      "PCTYRRND": 0.0612,
+      "PTRATIO": 0.0777,
+      "AVSALK": 0.0829,
+      "PERSPENK": 0.0838,
+      "AVYRSEXP": 0.1166,
+      "PCTAF": 0.1524,
+      "LOWINC": 0.4032
+    },
+    "cm_lr": [
+      [
+        31,
+        2
+      ],
+      [
+        5,
+        23
+      ]
+    ],
+    "cm_knn": [
+      [
+        30,
+        3
+      ],
+      [
+        4,
+        24
+      ]
+    ]
+  }
+}
